@@ -1,0 +1,73 @@
+variant,sample,min_rel,flagged,flagged_reference
+"reference (3 windows, quadratic)",Brazil nut,-0.008650442378,False,False
+"reference (3 windows, quadratic)",Cashew nut,-0.009374476993,False,False
+"reference (3 windows, quadratic)",Açaí,-0.09530876269,True,True
+"reference (3 windows, quadratic)",Passion fruit,-0.001889564545,False,False
+"reference (3 windows, quadratic)",Jabuticaba,-0.04803694686,True,True
+"reference (3 windows, quadratic)",Jatobá,-0.001938233784,False,False
+"reference (3 windows, quadratic)",Yam,-0.005001436654,False,False
+"reference (3 windows, quadratic)",Cará-roxo,-0.002723993797,False,False
+"reference (3 windows, quadratic)",Babassu,-0.01812439753,True,True
+"reference (3 windows, quadratic)",Cassava,-0.0594459068,True,True
+"reference (3 windows, quadratic)",Tapioca,-0.005220296561,False,False
+"reference (3 windows, quadratic)",Arrowroot,-0.06919350718,True,True
+without 3950-3700,Brazil nut,-0.02288819008,True,False
+without 3950-3700,Cashew nut,-0.0391640676,True,False
+without 3950-3700,Açaí,-0.08965732589,True,True
+without 3950-3700,Passion fruit,-0.02831972728,True,False
+without 3950-3700,Jabuticaba,-0.04770022207,True,True
+without 3950-3700,Jatobá,-0.02151174943,True,False
+without 3950-3700,Yam,-0.07068059463,True,False
+without 3950-3700,Cará-roxo,-0.01170026677,False,False
+without 3950-3700,Babassu,-0.01747110473,True,True
+without 3950-3700,Cassava,-0.05783388713,True,True
+without 3950-3700,Tapioca,-0.09580385708,True,False
+without 3950-3700,Arrowroot,-0.06693056241,True,True
+without 2700-2400,Brazil nut,-0.007648671281,False,False
+without 2700-2400,Cashew nut,-0.0076633052,False,False
+without 2700-2400,Açaí,-0.09344280891,True,True
+without 2700-2400,Passion fruit,-0.00116155851,False,False
+without 2700-2400,Jabuticaba,-0.0488935423,True,True
+without 2700-2400,Jatobá,-0.001259797277,False,False
+without 2700-2400,Yam,-0.003483450003,False,False
+without 2700-2400,Cará-roxo,-0.00203076186,False,False
+without 2700-2400,Babassu,-0.01738863918,True,True
+without 2700-2400,Cassava,-0.0586052496,True,True
+without 2700-2400,Tapioca,-0.004253204488,False,False
+without 2700-2400,Arrowroot,-0.06749727857,True,True
+without 2250-1850,Brazil nut,-0.00954640085,False,False
+without 2250-1850,Cashew nut,-0.01057592196,False,False
+without 2250-1850,Açaí,-0.1006401816,True,True
+without 2250-1850,Passion fruit,-0.002155956827,False,False
+without 2250-1850,Jabuticaba,-0.05488458374,True,True
+without 2250-1850,Jatobá,-0.002285769754,False,False
+without 2250-1850,Yam,-0.006043409444,False,False
+without 2250-1850,Cará-roxo,-0.002460792124,False,False
+without 2250-1850,Babassu,-0.02459119659,True,True
+without 2250-1850,Cassava,-0.06198726003,True,True
+without 2250-1850,Tapioca,-0.004314779266,False,False
+without 2250-1850,Arrowroot,-0.06922877181,True,True
+narrowed windows,Brazil nut,-0.008517074756,False,False
+narrowed windows,Cashew nut,-0.009291403048,False,False
+narrowed windows,Açaí,-0.09497857225,True,True
+narrowed windows,Passion fruit,-0.00188448016,False,False
+narrowed windows,Jabuticaba,-0.0478139412,True,True
+narrowed windows,Jatobá,-0.001965236829,False,False
+narrowed windows,Yam,-0.005017332827,False,False
+narrowed windows,Cará-roxo,-0.002759350184,False,False
+narrowed windows,Babassu,-0.0182913986,True,True
+narrowed windows,Cassava,-0.05960764842,True,True
+narrowed windows,Tapioca,-0.004737879912,False,False
+narrowed windows,Arrowroot,-0.06963994453,True,True
+linear reference line,Brazil nut,-0.00828498432,False,False
+linear reference line,Cashew nut,-0.007536715149,False,False
+linear reference line,Açaí,-0.08861621772,True,True
+linear reference line,Passion fruit,-0.001936918345,False,False
+linear reference line,Jabuticaba,-0.0499226791,True,True
+linear reference line,Jatobá,-0.001492788744,False,False
+linear reference line,Yam,-0.004217098046,False,False
+linear reference line,Cará-roxo,-0.002181960651,False,False
+linear reference line,Babassu,-0.0176471851,True,True
+linear reference line,Cassava,-0.05869088841,True,True
+linear reference line,Tapioca,-0.005545912499,False,False
+linear reference line,Arrowroot,-0.06675514669,True,True

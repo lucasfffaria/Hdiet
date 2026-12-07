@@ -1,0 +1,6 @@
+sample,model,k,R2_negative_bands,n_points_fitted,neg_area_before,neg_area_after,fraction_neg_area_removed,residual_negativity,min_abs_before,min_abs_after,max_T_pct,status,best_single,best_single_R2,second_single,second_single_R2
+Açaí,Tapioca+Session residue (arrowroot-derived),0.181;0.078,0.6474270989,818,28.59847949,14.38730806,0.4969205245,16.7769043,-0.09530877096,-0.0342591096,123.1951417,excluded,Tapioca,0.571450036,Yam,0.5063874065
+Jabuticaba,Session residue (arrowroot-derived),0.589,0.9279351914,778,18.0276237,4.993317774,0.7230185265,0.6563818851,-0.04803712107,-0.02151826897,107.860805,corrected,Session residue (arrowroot-derived),0.9279351914,Cará-roxo,0.6224259247
+Babassu,Cashew nut+Tapioca,0.086;0.030,0.6085991699,797,8.130485837,4.810431161,0.4083464067,0.02509847868,-0.01812423204,-0.007440566039,101.6406809,excluded,Cashew nut,0.5758074854,Passion fruit,0.36591643
+Cassava,Brazil nut+Session residue (arrowroot-derived),0.401;0.711,0.9842233461,854,29.2002993,2.667661387,0.9086426697,0.1575743507,-0.0594458637,-0.02578590676,112.9553362,corrected,Session residue (arrowroot-derived),0.7266873732,Cashew nut,0.6039470755
+Arrowroot,Session residue (arrowroot-derived),1.000,1,842,27.09902915,2.731519689,0.8992023045,0.7166519552,-0.06919316402,-0.03414258999,114.437959,corrected,Session residue (arrowroot-derived),1,Cará-roxo,0.6234252664

@@ -1,0 +1,23 @@
+analysis,variant,scenario,n_changed,flours_changed
+band boundaries,boundaries x0.5 (0.05/0.5/5),f = 1,6,Babassu; Arrowroot; Cashew nut; Tapioca; Camu-camu; Açaí
+band boundaries,boundaries x0.5 (0.05/0.5/5),f = 0.1,6,Babassu; Arrowroot; Cashew nut; Tapioca; Camu-camu; Açaí
+band boundaries,boundaries x0.5 (0.05/0.5/5),population average,0,
+band boundaries,boundaries x0.5 (0.05/0.5/5),habitual 20 g/d,1,Passion fruit
+band boundaries,boundaries x1/sqrt(10) (0.0316/0.316/3.16),f = 1,7,Babassu; Arrowroot; Cashew nut; Tapioca; Camu-camu; Açaí; Passion fruit
+band boundaries,boundaries x1/sqrt(10) (0.0316/0.316/3.16),f = 0.1,7,Babassu; Arrowroot; Cashew nut; Tapioca; Camu-camu; Açaí; Passion fruit
+band boundaries,boundaries x1/sqrt(10) (0.0316/0.316/3.16),population average,0,
+band boundaries,boundaries x1/sqrt(10) (0.0316/0.316/3.16),habitual 20 g/d,1,Passion fruit
+band boundaries,boundaries x sqrt(10) (0.316/3.16/31.6),f = 1,6,Brazil nut; Jatobá; Cará-roxo; Cassava; Jabuticaba; Yam
+band boundaries,boundaries x sqrt(10) (0.316/3.16/31.6),f = 0.1,6,Brazil nut; Jatobá; Cará-roxo; Cassava; Jabuticaba; Yam
+band boundaries,boundaries x sqrt(10) (0.316/3.16/31.6),population average,0,
+band boundaries,boundaries x sqrt(10) (0.316/3.16/31.6),habitual 20 g/d,1,Brazil nut
+band boundaries,boundaries x2 (0.2/2/20),f = 1,6,Brazil nut; Jatobá; Cará-roxo; Cassava; Jabuticaba; Yam
+band boundaries,boundaries x2 (0.2/2/20),f = 0.1,6,Brazil nut; Jatobá; Cará-roxo; Cassava; Jabuticaba; Yam
+band boundaries,boundaries x2 (0.2/2/20),population average,0,
+band boundaries,boundaries x2 (0.2/2/20),habitual 20 g/d,1,Brazil nut
+intake,population-average intake x0.5,population average,0,
+intake,population-average intake x2,population average,0,
+intake,population-average intake x10,population average,0,
+intake,habitual intake 10 g/d (instead of 20),habitual,1,Brazil nut -> I
+intake,habitual intake 50 g/d (instead of 20),habitual,1,Passion fruit -> II
+intake,habitual intake 100 g/d (instead of 20),habitual,2,Yam; Passion fruit -> II; II

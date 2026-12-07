@@ -1,0 +1,14 @@
+sample_code,sample,product_as_invoiced,brand_on_invoice,supplier,supplier_location,invoice_date,amount_purchased,mass_counted_g,bulk_density_g_cm3,origin_reported_in_ref1,purchase_record,botanical_source
+S1,Brazil nut,Brazil-nut flour,,,,,,120,0.48,Brazilian Amazon,not retained,Bertholletia excelsa
+S2,Babassu,Babassu mesocarp flour ('farinha de mesocarpo de coco babaçu'),COOPAESP,Cooperativa Central do Cerrado,"Brasília, DF",2025-06-06,1 × 500 g,160,0.63,Brazil,invoice,Attalea speciosa
+S3,Arrowroot,Arrowroot flour ('farinha de araruta'),,Relva Verde Alimentos,"Ibiporã, PR",2025-06-06,3 × 130 g,190,0.65,"Maranhão, Piauí, Tocantins, Goiás, Minas Gerais, Bahia and Mato Grosso",invoice,Maranta arundinacea
+S4,Jatobá,Jatobá flour ('farinha de jatobá'),Central do Cerrado,Cooperativa Central do Cerrado,"Brasília, DF",2025-06-06,3 × 100 g,100,0.28,"Amazon, Atlantic Forest, Pantanal and Cerrado",invoice,Hymenaea spp.
+S5,Cashew nut,Cashew-nut flour,,,,,,150,0.76,Northeastern Brazil,not retained,Anacardium occidentale
+S6,Cará-roxo,Purple-yam flour ('farinha de cará-roxo'),Terramazonia,GJK Shopping,"Piracicaba, SP",2025-06-05,1 × 200 g,200,0.8,Brazilian Amazon,invoice,Dioscorea trifida
+S7,Cassava,Coarse cassava flour ('farinha de mandioca grossa'),KiSabor,Amazon Serviços de Varejo do Brasil,"São João de Meriti, RJ",2025-06-07,1 × 1 kg,120,0.43,Brazilian Amazon,invoice,Manihot esculenta
+S8,Tapioca,Hydrated tapioca ('tapioca hidratada'),KiSabor,Amazon Serviços de Varejo do Brasil,"São João de Meriti, RJ",2025-06-05,1 × 500 g,200,0.69,Brazilian Amazon,invoice,Manihot esculenta
+S9,Camu-camu,"Camu-camu powder ('camu-camu em pó'), sold in bulk",,Nova Geração Comestíveis,"Niterói, RJ",2025-06-05,0.3 kg,200,0.65,Brazilian Amazon,invoice,Myrciaria dubia
+S10,Açaí,"Açaí powder ('açaí em pó puro'), sold in bulk",,Cerealista Express,"São Paulo, SP",2025-06-06,1 × 500 g,220,0.67,Brazilian Amazon,invoice,Euterpe oleracea
+S11,Jabuticaba,"Jabuticaba flour ('farinha de jabuticaba'), sold in bulk",,Cerealista Express,"São Paulo, SP",2025-06-06,1 × 500 g,170,0.48,Brazil (general),invoice,Plinia cauliflora
+S12,Yam,Yam flour ('farinha de inhame'),,Empório Terra Vitta Produtos Naturais,"São Paulo, SP",2025-06-05,1 × 500 g,250,0.74,São Paulo,invoice,Dioscorea spp.
+S13,Passion fruit,Passion-fruit flour ('farinha de maracujá'),,Empório Terra Vitta Produtos Naturais,"São Paulo, SP",2025-06-05,1 × 500 g,130,0.43,Brazilian Amazon,invoice,Passiflora alata

@@ -1,0 +1,14 @@
+sample,sample_code,botanical_source,plant_part,processing_category,Ra226_Bqkg,Ra226_unc,Ra228_Bqkg,Ra228_unc,K40_Bqkg,K40_unc,K_xrf_mgkg,Rb_mgkg,Sr_mgkg,Ba_mgkg,Zn_mgkg,Cu_mgkg,CaO_pct,MgO_pct,K2O_pct,P2O5_pct,SiO2_pct,consumption_kg_yr,E_ing_published_mSv_yr,IRBRF_published
+Brazil nut,S1,Bertholletia excelsa,seed (kernel),whole tissue,33,1,23.5,0.8,180,10,,,,,,,,,,,,0.05,1E-03,2E+04
+Babassu,S2,Attalea speciosa,fruit mesocarp,whole tissue,0.3,0.5,1.6,0.3,210,10,15042,21,14,141,35,44,3.6,20.0,63.5,11.7,7.3,0.03,8E-05,3E+05
+Arrowroot,S3,Maranta arundinacea,rhizome (extracted starch),refined starch,1.2,0.3,1.0,0.2,14,2,388,6,12,161,25,25,,53.6,10.1,19.2,18.0,0.05,6E-05,5E+05
+Jatobá,S4,Hymenaea spp.,fruit pulp,whole tissue,1.1,0.7,3.5,0.5,410,20,59724,72,12,105,58,43,3.3,26.3,67.7,3.6,0.9,0.01,5E-05,7E+05
+Cashew nut,S5,Anacardium occidentale,seed (kernel),whole tissue,1.9,0.5,1.7,0.3,200,10,,,,,,,,,,,,0.05,1E-04,3E+05
+Cará-roxo,S6,Dioscorea trifida,tuber,whole tissue,2.2,0.4,2.2,0.3,360,20,35679,96,19,133,115,58,,,,,,0.02,9E-05,3E+05
+Cassava,S7,Manihot esculenta,root (grated/pressed/roasted),pressed and roasted,2.6,0.6,2.6,0.3,65,6,5951,17,37,177,46,25,10.7,44.7,31.9,,3.3,2.3,7E-03,4E+03
+Tapioca,S8,Manihot esculenta,root (extracted starch),refined starch,1.9,0.4,1.4,0.2,34,4,1889,5,12,141,26,22,1.0,150.9,,,,1.2,2E-03,2E+04
+Camu-camu,S9,Myrciaria dubia,fruit,whole tissue,1.8,0.4,1.6,0.3,20,3,,,,,,,2.9,118.5,,,,0.01,2E-05,2E+06
+Açaí,S10,Euterpe oleracea,fruit,whole tissue,1.4,0.4,1.8,0.3,270,10,28135,91,27,147,126,49,2.0,5.7,68.8,26.4,2.7,0.10,3E-04,1E+05
+Jabuticaba,S11,Plinia cauliflora,fruit (peel/seed),whole tissue,1.7,0.4,2.3,0.3,112,7,11290,24,19,152,39,70,5.1,40.1,48.6,7.2,0.8,0.02,6E-05,6E+05
+Yam,S12,Dioscorea spp.,tuber,whole tissue,1.8,0.4,3.6,0.3,1070,50,111211,46,33,151,54,38,2.8,4.0,86.5,7.9,0.5,0.30,3E-03,1E+04
+Passion fruit,S13,Passiflora alata,fruit peel,whole tissue,6.6,0.6,7.4,0.6,610,30,68986,66,57,163,92,33,7.7,13.0,64.0,10.5,4.8,0.04,4E-04,6E+04

@@ -1,0 +1,2 @@
+test,n,rho,p_perm,ci_lo,ci_hi,loo_min,loo_max,median_ratio_Kxrf_to_Kgamma,ratio_min,ratio_max,loglog_slope,loglog_intercept
+K_xrf vs 40K,10,1,4.999750012e-05,1,1,1,1,3.16860369,0.8785428571,4.617684878,0.7603798813,1.350813896

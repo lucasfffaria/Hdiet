@@ -1,0 +1,162 @@
+sample,perturbation,level,noise_sd,false_positive_rate,min_rel
+Brazil nut,white noise,SD 0.001 a.u.,0.001,0,
+Brazil nut,white noise,SD 0.002 a.u.,0.002,0,
+Brazil nut,white noise,SD 0.005 a.u.,0.005,0.724,
+Brazil nut,white noise,SD 0.010 a.u.,0.01,1,
+Brazil nut,white noise,SD 0.020 a.u.,0.02,1,
+Brazil nut,linear drift,+0.01 a.u.,,0,-0.008650442378
+Brazil nut,linear drift,-0.01 a.u.,,0,-0.008650442378
+Brazil nut,linear drift,+0.02 a.u.,,0,-0.008650442378
+Brazil nut,linear drift,-0.02 a.u.,,0,-0.008650442378
+Brazil nut,linear drift,+0.05 a.u.,,0,-0.008650442378
+Brazil nut,linear drift,-0.05 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,+0.01 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,-0.01 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,+0.02 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,-0.02 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,+0.05 a.u.,,0,-0.008650442378
+Brazil nut,quadratic drift,-0.05 a.u.,,0,-0.008650442378
+Brazil nut,cubic drift,+0.01 a.u.,,0,-0.009511903564
+Brazil nut,cubic drift,-0.01 a.u.,,0,-0.007788981193
+Brazil nut,cubic drift,+0.02 a.u.,,0,-0.01037336475
+Brazil nut,cubic drift,-0.02 a.u.,,0,-0.006927520007
+Brazil nut,cubic drift,+0.05 a.u.,,1,-0.0484955467
+Brazil nut,cubic drift,-0.05 a.u.,,0,-0.004344234545
+Cashew nut,white noise,SD 0.001 a.u.,0.001,0,
+Cashew nut,white noise,SD 0.002 a.u.,0.002,0.01,
+Cashew nut,white noise,SD 0.005 a.u.,0.005,0.912,
+Cashew nut,white noise,SD 0.010 a.u.,0.01,1,
+Cashew nut,white noise,SD 0.020 a.u.,0.02,1,
+Cashew nut,linear drift,+0.01 a.u.,,0,-0.009374476993
+Cashew nut,linear drift,-0.01 a.u.,,0,-0.009374476993
+Cashew nut,linear drift,+0.02 a.u.,,0,-0.009374476993
+Cashew nut,linear drift,-0.02 a.u.,,0,-0.009374476993
+Cashew nut,linear drift,+0.05 a.u.,,0,-0.009374476993
+Cashew nut,linear drift,-0.05 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,+0.01 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,-0.01 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,+0.02 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,-0.02 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,+0.05 a.u.,,0,-0.009374476993
+Cashew nut,quadratic drift,-0.05 a.u.,,0,-0.009374476993
+Cashew nut,cubic drift,+0.01 a.u.,,0,-0.01025200715
+Cashew nut,cubic drift,-0.01 a.u.,,0,-0.008496946837
+Cashew nut,cubic drift,+0.02 a.u.,,0,-0.01112953731
+Cashew nut,cubic drift,-0.02 a.u.,,0,-0.00761941668
+Cashew nut,cubic drift,+0.05 a.u.,,1,-0.01376212778
+Cashew nut,cubic drift,-0.05 a.u.,,0,-0.005000915469
+Passion fruit,white noise,SD 0.001 a.u.,0.001,0,
+Passion fruit,white noise,SD 0.002 a.u.,0.002,0,
+Passion fruit,white noise,SD 0.005 a.u.,0.005,0,
+Passion fruit,white noise,SD 0.010 a.u.,0.01,0.548,
+Passion fruit,white noise,SD 0.020 a.u.,0.02,1,
+Passion fruit,linear drift,+0.01 a.u.,,0,-0.001889564545
+Passion fruit,linear drift,-0.01 a.u.,,0,-0.001889564545
+Passion fruit,linear drift,+0.02 a.u.,,0,-0.001889564545
+Passion fruit,linear drift,-0.02 a.u.,,0,-0.001889564545
+Passion fruit,linear drift,+0.05 a.u.,,0,-0.001889564545
+Passion fruit,linear drift,-0.05 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,+0.01 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,-0.01 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,+0.02 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,-0.02 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,+0.05 a.u.,,0,-0.001889564545
+Passion fruit,quadratic drift,-0.05 a.u.,,0,-0.001889564545
+Passion fruit,cubic drift,+0.01 a.u.,,0,-0.002440111506
+Passion fruit,cubic drift,-0.01 a.u.,,0,-0.001787722761
+Passion fruit,cubic drift,+0.02 a.u.,,0,-0.003024472731
+Passion fruit,cubic drift,-0.02 a.u.,,0,-0.001960557824
+Passion fruit,cubic drift,+0.05 a.u.,,1,-0.03505528713
+Passion fruit,cubic drift,-0.05 a.u.,,0,-0.002918021542
+Jatobá,white noise,SD 0.001 a.u.,0.001,0,
+Jatobá,white noise,SD 0.002 a.u.,0.002,0,
+Jatobá,white noise,SD 0.005 a.u.,0.005,0.002,
+Jatobá,white noise,SD 0.010 a.u.,0.01,0.622,
+Jatobá,white noise,SD 0.020 a.u.,0.02,1,
+Jatobá,linear drift,+0.01 a.u.,,0,-0.001938233784
+Jatobá,linear drift,-0.01 a.u.,,0,-0.001938233784
+Jatobá,linear drift,+0.02 a.u.,,0,-0.001938233784
+Jatobá,linear drift,-0.02 a.u.,,0,-0.001938233784
+Jatobá,linear drift,+0.05 a.u.,,0,-0.001938233784
+Jatobá,linear drift,-0.05 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,+0.01 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,-0.01 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,+0.02 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,-0.02 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,+0.05 a.u.,,0,-0.001938233784
+Jatobá,quadratic drift,-0.05 a.u.,,0,-0.001938233784
+Jatobá,cubic drift,+0.01 a.u.,,0,-0.002658517343
+Jatobá,cubic drift,-0.01 a.u.,,0,-0.001412208681
+Jatobá,cubic drift,+0.02 a.u.,,0,-0.003379811481
+Jatobá,cubic drift,-0.02 a.u.,,0,-0.001582632207
+Jatobá,cubic drift,+0.05 a.u.,,1,-0.04660249098
+Jatobá,cubic drift,-0.05 a.u.,,0,-0.0034009068
+Yam,white noise,SD 0.001 a.u.,0.001,0,
+Yam,white noise,SD 0.002 a.u.,0.002,0,
+Yam,white noise,SD 0.005 a.u.,0.005,0,
+Yam,white noise,SD 0.010 a.u.,0.01,0.72,
+Yam,white noise,SD 0.020 a.u.,0.02,1,
+Yam,linear drift,+0.01 a.u.,,0,-0.005001436654
+Yam,linear drift,-0.01 a.u.,,0,-0.005001436654
+Yam,linear drift,+0.02 a.u.,,0,-0.005001436654
+Yam,linear drift,-0.02 a.u.,,0,-0.005001436654
+Yam,linear drift,+0.05 a.u.,,0,-0.005001436654
+Yam,linear drift,-0.05 a.u.,,0,-0.005001436654
+Yam,quadratic drift,+0.01 a.u.,,0,-0.005001436654
+Yam,quadratic drift,-0.01 a.u.,,0,-0.005001436654
+Yam,quadratic drift,+0.02 a.u.,,0,-0.005001436654
+Yam,quadratic drift,-0.02 a.u.,,0,-0.005001436654
+Yam,quadratic drift,+0.05 a.u.,,0,-0.005001436654
+Yam,quadratic drift,-0.05 a.u.,,0,-0.005001436654
+Yam,cubic drift,+0.01 a.u.,,0,-0.005551983616
+Yam,cubic drift,-0.01 a.u.,,0,-0.004450889693
+Yam,cubic drift,+0.02 a.u.,,0,-0.006102530577
+Yam,cubic drift,-0.02 a.u.,,0,-0.003900342731
+Yam,cubic drift,+0.05 a.u.,,0,-0.007754171462
+Yam,cubic drift,-0.05 a.u.,,0,-0.00320014258
+Cará-roxo,white noise,SD 0.001 a.u.,0.001,0,
+Cará-roxo,white noise,SD 0.002 a.u.,0.002,0,
+Cará-roxo,white noise,SD 0.005 a.u.,0.005,0,
+Cará-roxo,white noise,SD 0.010 a.u.,0.01,0.77,
+Cará-roxo,white noise,SD 0.020 a.u.,0.02,1,
+Cará-roxo,linear drift,+0.01 a.u.,,0,-0.002723993797
+Cará-roxo,linear drift,-0.01 a.u.,,0,-0.002723993797
+Cará-roxo,linear drift,+0.02 a.u.,,0,-0.002723993797
+Cará-roxo,linear drift,-0.02 a.u.,,0,-0.002723993797
+Cará-roxo,linear drift,+0.05 a.u.,,0,-0.002723993797
+Cará-roxo,linear drift,-0.05 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,+0.01 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,-0.01 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,+0.02 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,-0.02 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,+0.05 a.u.,,0,-0.002723993797
+Cará-roxo,quadratic drift,-0.05 a.u.,,0,-0.002723993797
+Cará-roxo,cubic drift,+0.01 a.u.,,0,-0.003447492582
+Cará-roxo,cubic drift,-0.01 a.u.,,0,-0.002000495011
+Cará-roxo,cubic drift,+0.02 a.u.,,0,-0.004170991368
+Cará-roxo,cubic drift,-0.02 a.u.,,0,-0.001276996225
+Cará-roxo,cubic drift,+0.05 a.u.,,1,-0.03706333147
+Cará-roxo,cubic drift,-0.05 a.u.,,0,-0.002979952438
+Tapioca,white noise,SD 0.001 a.u.,0.001,0,
+Tapioca,white noise,SD 0.002 a.u.,0.002,0,
+Tapioca,white noise,SD 0.005 a.u.,0.005,0.008,
+Tapioca,white noise,SD 0.010 a.u.,0.01,0.944,
+Tapioca,white noise,SD 0.020 a.u.,0.02,1,
+Tapioca,linear drift,+0.01 a.u.,,0,-0.005220296561
+Tapioca,linear drift,-0.01 a.u.,,0,-0.005220296561
+Tapioca,linear drift,+0.02 a.u.,,0,-0.005220296561
+Tapioca,linear drift,-0.02 a.u.,,0,-0.005220296561
+Tapioca,linear drift,+0.05 a.u.,,0,-0.005220296561
+Tapioca,linear drift,-0.05 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,+0.01 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,-0.01 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,+0.02 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,-0.02 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,+0.05 a.u.,,0,-0.005220296561
+Tapioca,quadratic drift,-0.05 a.u.,,0,-0.005220296561
+Tapioca,cubic drift,+0.01 a.u.,,0,-0.005079851943
+Tapioca,cubic drift,-0.01 a.u.,,0,-0.005360741179
+Tapioca,cubic drift,+0.02 a.u.,,0,-0.004939407325
+Tapioca,cubic drift,-0.02 a.u.,,0,-0.005501200046
+Tapioca,cubic drift,+0.05 a.u.,,0,-0.004518073471
+Tapioca,cubic drift,-0.05 a.u.,,0,-0.005948289658

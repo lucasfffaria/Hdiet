@@ -1,0 +1,20 @@
+sample_type,source_type,path,n,median_abs_dSMI,max_abs_dSMI,median_abs_relerr_CO,median_abs_relerr_CH,median_k_ratio,source_identified
+carbohydrate-dominated,carbohydrate film,"flagged, corrected",8,0.3453844245,0.4714533134,0.6959097872,0.5225057814,0.4782786209,1.0
+carbohydrate-dominated,carbohydrate film,"flagged, excluded",4,0.2143590128,0.4482344862,0.5782500447,0.3469295366,0.278961022,1.0
+carbohydrate-dominated,carbohydrate film,"flagged, no model",2,,,,,,
+carbohydrate-dominated,carbohydrate film,not flagged (uncorrected),46,0.01968655139,0.4874577696,0.04519562828,0.1712592229,,
+carbohydrate-dominated,oilseed film,"flagged, corrected",25,0.02822959137,0.1367280944,0.07077433063,0.4021789156,0.7861668664,0.88
+carbohydrate-dominated,oilseed film,"flagged, excluded",1,0.2881368978,0.2881368978,0.5952577257,0.6262493192,0,0.0
+carbohydrate-dominated,oilseed film,not flagged (uncorrected),4,0.07011616424,0.1412919627,0.3165936839,0.4308581675,,
+carbohydrate-dominated,session residue,"flagged, corrected",8,0.04071825967,0.1079210839,0.05236297868,0.1473692186,0.7652566849,1.0
+carbohydrate-dominated,session residue,not flagged (uncorrected),7,0.028480809,0.06069043839,0.06667755845,0.3199805205,,
+oilseed,carbohydrate film,"flagged, corrected",6,0.09229995348,0.2319183278,0.1911946786,0.1645860103,0,0.3333333333333333
+oilseed,carbohydrate film,"flagged, excluded",1,0.1819938683,0.1819938683,0.6023986085,0.3787852012,0.3214448748,1.0
+oilseed,carbohydrate film,"flagged, no model",9,,,,,,
+oilseed,carbohydrate film,not flagged (uncorrected),14,0.03462977681,0.06669129723,0.06151409033,0.07131446038,,
+oilseed,oilseed film,"flagged, corrected",1,0.3407004216,0.3407004216,0.06461500354,0.9011192334,0,0.0
+oilseed,oilseed film,"flagged, excluded",1,0.1505513448,0.1505513448,0.06436365281,0.5969434073,0,0.0
+oilseed,oilseed film,"flagged, no model",1,,,,,,
+oilseed,oilseed film,not flagged (uncorrected),3,0.009930598861,0.1001725995,0.04548742463,0.1703765885,,
+oilseed,session residue,"flagged, corrected",1,0.05080765355,0.05080765355,0.146882233,0.04687368082,0.5445946708,1.0
+oilseed,session residue,not flagged (uncorrected),5,0.03249877601,0.1169309316,0.1180401799,0.06034252314,,

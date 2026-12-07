@@ -1,0 +1,15 @@
+,value
+spearman_RaeqNoK_Hf1,0.9835164835164836
+pearson_RaeqNoK_Hf1,0.9997793864024669
+spearman_Raeq_Hf1,0.8186813186813187
+spearman_RaeqNoK_Hpop,0.38461538461538464
+spearman_Hf1_Hpop,0.34615384615384615
+spearman_intake_Hpop,0.9030782753539657
+sum_f_population,0.007599999999999999
+sum_H_population,0.010508349999999998
+Th228_bound_eq_share_of_228Ra_term,0.10434782608695652
+Th228_bound_te_share_of_228Ra_term,0.15631304347826086
+Th228_bound_rel_increase_min,0.09957242192103712
+Th228_bound_rel_increase_max,0.14526060606060603
+H_f1_rel_unc_min,0.024315614075203707
+H_f1_rel_unc_max,0.21035183432955049

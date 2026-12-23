@@ -1,0 +1,8 @@
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\percent-encoding/3c8a66bbd4e202e1\out\percent_encoding-3c8a66bbd4e202e1.d: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\ascii_set.rs
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\percent-encoding/3c8a66bbd4e202e1\out\libpercent_encoding-3c8a66bbd4e202e1.rlib: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\ascii_set.rs
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\percent-encoding/3c8a66bbd4e202e1\out\libpercent_encoding-3c8a66bbd4e202e1.rmeta: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\ascii_set.rs
+
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\lib.rs:
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\percent-encoding-2.3.2\src\ascii_set.rs:

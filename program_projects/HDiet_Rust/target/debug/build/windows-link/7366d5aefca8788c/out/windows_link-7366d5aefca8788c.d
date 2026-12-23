@@ -1,0 +1,8 @@
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\windows-link/7366d5aefca8788c\out\windows_link-7366d5aefca8788c.d: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\../readme.md
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\windows-link/7366d5aefca8788c\out\libwindows_link-7366d5aefca8788c.rlib: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\../readme.md
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\windows-link/7366d5aefca8788c\out\libwindows_link-7366d5aefca8788c.rmeta: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\../readme.md
+
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\lib.rs:
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-link-0.2.1\src\../readme.md:

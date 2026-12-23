@@ -1,0 +1,9 @@
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\utf_types/115fbbba392cfca4\out\utf_types-115fbbba392cfca4.d: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf16.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf8.rs
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\utf_types/115fbbba392cfca4\out\libutf_types-115fbbba392cfca4.rlib: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf16.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf8.rs
+
+C:\Users\lucas\Desktop\ARTIGOS\1PUBLICADOS\2026_2\1A Dietary Hazard Index for Screening Radionuclides in Food\versão_revisão\Supplementary_Material_Zenodo\Calculator\HDiet_Rust\target\debug\build\utf_types/115fbbba392cfca4\out\libutf_types-115fbbba392cfca4.rmeta: C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\lib.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf16.rs C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf8.rs
+
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\lib.rs:
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf16.rs:
+C:\Users\lucas\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\utf_types-1.0.0\src\utf8.rs:

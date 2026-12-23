@@ -1,0 +1,139 @@
+WHAT THIS PROGRAM DOES
+----------------------
+It computes the Dietary Hazard Index (H_diet), a food-specific radiological screening
+index, from the measured activity concentrations of a food sample.  You only enter the
+data; the program computes every intake scenario.  Press Calculate (or Enter in any input
+field); the results follow later changes of the age group and of the parameters
+automatically.  Hover the field labels for field-by-field help.
+
+THE INDEX  (Eqs. 6-10 of the manuscript)
+---------
+   E_i    = C_i * f * M * e_ing,i              (committed effective dose, Sv/y; Eq. 6)
+   L_i    = D_ref / (f * M * e_ing,i)          (per-nuclide screening limit, Bq/kg; Eq. 7)
+   H_diet = sum_i  C_i / L_i   =  E / D_ref     (dimensionless dose fraction; Eq. 8)
+   L_i    = D_ref / (m * e_ing,i)              (limit for a stated intake m, Bq/kg; Eq. 9)
+   ELCR   = H_diet * D_ref * T * r             (nominal lifetime risk indicator; Eq. 10)
+
+   C_i     : measured activity concentration of nuclide i (Bq/kg)
+   e_ing,i : ingestion dose coefficient, ICRP Publication 72 as compiled in Publication 119 (Sv/Bq)
+   D_ref   : reference dose (default 1 mSv/y = 1e-3 Sv)
+   M       : annual reference consumption (default 550 kg/y, Codex adult reference;
+             M_inf = 200 kg/y for the age group Infant (Codex))
+   m       : annual intake of the food (kg/y)
+   f       : dietary fraction, f = m / M (share of the diet this food represents)
+
+H_diet <= 1 means the annual committed effective dose is at or below D_ref.
+
+INTAKE SCENARIOS  (Section 2.12)
+----------------
+Because the effect of f is linear, the same measurements are read under several intake
+assumptions, all computed at once:
+   f = 1     concentration screen: this food as the whole diet (a theoretical upper
+             bound, consumption-independent)
+   f = 0.1   the fraction used in the derivation of the Codex guideline levels
+   f = m/M   population average, from the per-capita consumption m (kg/y); national
+             averages include non-consumers
+   habitual  a hypothetical regular consumer eating a fixed daily portion
+             (default 20 g/d = 7.3 kg/y, f = 0.0133)
+   custom f  any other share you set
+
+Critical daily intakes: the report also gives the intakes at which the index reaches 0.1,
+1 and 10, m_d* = H x D_ref / (0.365 x sum_i C_i e_ing,i) in g/d, with their propagated
+uncertainty (Table 7 and Table S12a).  For a partial index they are upper bounds.
+
+MASS BASIS
+----------
+Activities and consumption must be on the same mass basis.  For dry or dehydrated
+products (e.g. flours as marketed), f = 1 means M kilograms of that dry product per year:
+a hypothetical extreme that should not be equated with the Codex reference diet, which
+refers to food as consumed.
+
+PARTIAL INDICES  (Section 2.10)
+---------------
+The sum runs over the nuclides that were measured.  Leave a field blank for a nuclide that
+was not measured: the result is then a partial index, identified by the nuclides it
+includes (for example H_diet,Ra for 226-Ra + 228-Ra), and a lower bound of the complete
+index.  Enter 0 only for a nuclide actually measured as zero.
+
+UNCERTAINTY
+-----------
+Enter the combined standard uncertainty u of each activity (optional).  It is propagated
+as u_H = sqrt( sum_i (u_i / L_i)^2 ), treating the nuclides as uncorrelated, and scales
+with f like the index itself.
+
+INTERPRETATION BANDS  (Section 2.11; colours in the results)
+--------------------
+   I    H_diet <= 0.1   below the screening level (0.1 mSv/y for
+                        D_ref = 1 mSv/y; WHO drinking-water criterion)       (green)
+   II   0.1 - 1         below the reference dose but above the screening level;
+                        record and monitor                                   (amber)
+   III  1 - 10          exceeds the reference dose under the assumed intake;
+                        re-evaluate with realistic intake data               (orange)
+   IV   > 10            priority for detailed assessment                     (red)
+The 0.1 and 1 boundaries are anchored in the screening level and in D_ref; the boundary
+at 10 is an order-of-magnitude step without independent regulatory basis.  The dose ranges
+shown in the results scale with the D_ref in use.  The bands are provisional categories
+for prioritising further assessment, not validated risk classes, and for a partial index
+every band assignment is a lower bound.
+
+REFERENCE DOSE AND LIFETIME RISK
+--------------------------------
+D_ref = 1 mSv/y is the dose criterion behind the Codex guideline levels, the IAEA
+reference level for commodities and the ICRP public dose limit for planned exposures.  It
+should not be read as a food-safety limit: natural radionuclides in food are an existing
+exposure situation.  The nominal lifetime risk indicator ELCR = H_diet x D_ref x T x r
+(Eq. 10) uses the ICRP nominal risk coefficient, a detriment-adjusted, population-averaged
+quantity, so it is reported only as an order-of-magnitude indicator (Table S14).  It should
+not be read against the 1e-6 to 1e-4 range of excess lifetime risk that the US EPA uses to
+set remediation goals at contaminated sites, which belongs to a different framework.
+
+DIET BASKET  (additivity across foods, Section 2.10)
+-----------
+Each food k of a diet or monitoring basket gets its own fraction f_k = m_k / M.  The sum of
+H_diet,k(f_k) is the total committed effective dose from the basket as a fraction of D_ref,
+and the condition sum f_k <= 1 is a built-in plausibility check on the consumption data.
+Use "Add to basket" on the Calculator tab; the food enters with its per-capita consumption
+m (or, if blank, the habitual portion or the custom f), which can be edited in the basket.
+
+WHY 40-K IS EXCLUDED
+--------------------
+Body potassium is held constant by homeostasis, so the 40-K dose does not vary with
+intake.  Including it in an intake-based index would be meaningless.  40-K is therefore
+excluded from H_diet and used only in the traditional comparison indices; its small, fixed
+dose must be added separately where a complete dose accounting is required.
+
+PARAMETERS (DATABASE) TAB
+-------------------------
+All coefficients and parameters are editable and can be saved to / loaded from a JSON
+file (files saved by earlier versions still load).  Age-specific ingestion coefficients
+(Infant (Codex), 1 yr, 5 yr, 10 yr, 15 yr, Adult) are preset for all eight radionuclides
+from ICRP Publication 72, as compiled in ICRP Publication 119 (Supplementary Table S10a).
+For the selected age group the table also shows the screening limits at f = 1 and f = 0.1
+(Eq. 7) and the limits for the default habitual portion (Eq. 9), so Table 6 and Table S10a
+can be regenerated for any D_ref, M or coefficient set, including the revised ICRP-158
+coefficients as they are published.  An edited coefficient applies to the age group shown
+only and is marked "edited" in the Source column; typing back the preset value removes the
+edit.
+
+The reference consumption M is the adult value (550 kg/y) for every age group except
+Infant (Codex), which uses M_inf (200 kg/y): the Codex infant construction, i.e. the
+coefficients for intake during the first year of life (ICRP age group 3 months) with the
+infant consumption of the Codex derivation.  For 1 yr to 15 yr, keeping the adult M
+isolates the effect of the coefficient.  IAEA-TECDOC-2011 pairs 200 kg/y with the 1-year
+coefficients instead: to reproduce it, select 1 yr (the intake-based results do not depend
+on M) and, for the f-based results and limits, set M = 200 kg/y.  Neither convention
+replaces a complete age-specific dietary assessment.
+
+TRADITIONAL INDICES (COMPARISON ONLY)
+-------------------------------------
+Ra_eq, H_ex and H_in are computed only to show how they differ from H_diet.  Their
+thorium-series term uses the measured 228-Ra when positive or when 232-Th is absent (C_Th = A(228-Ra), the usual
+practice in food studies) and 232-Th otherwise; the report states which one was used.
+
+Sources: ICRP Publication 72 (1996) and 119 (2012) (dose coefficients); ICRP Publication
+103 (2007) (nominal risk coefficient); ICRP Publication 158 (2024) for the revised
+coefficients now being published; FAO/WHO Codex Alimentarius (1995) (reference
+consumption, dietary fraction and infant construction); IAEA-TECDOC-2011 (2022) (infant
+convention); Faria da Silva et al., Food Chemistry 520 (2026) 149707
+(example data).  This tool is a screening aid, not a substitute for a full dietary dose
+assessment.

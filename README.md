@@ -1,17 +1,46 @@
-# Dietary Hazard Index (H<sub>diet</sub>) and ATR-FTIR characterisation of Brazilian sociobiodiversity flours: data and analysis code
+# Dietary Hazard Index (Hdiet): calculator, Supplementary Material, data and analysis code
 
-This repository contains the input data, the analysis code and the numerical results of the article *A Dietary Hazard Index (H<sub>diet</sub>) for screening radionuclides in food: application to biodiversity-sourced Brazilian flours with complementary ATR-FTIR characterisation* (L. Faria da Silva et al.). The pipeline in `pipeline/` regenerates every file in `results/` from the files in `data/`; the tables and figures of the article and of its Supplementary Material are built from these result files (see [Result files](#result-files)).
+This record accompanies the article *A Dietary Hazard Index (Hdiet) for screening radionuclides in food: application to biodiversity-sourced Brazilian flours with complementary ATR-FTIR characterisation* (L. Faria da Silva et al.). It contains the Hdiet Calculator, the Supplementary Material of the article and the input data, analysis code and numerical results behind its tables and figures. The pipeline in `pipeline/` regenerates every file in `results/` from the files in `data/`; the tables and figures of the article and of its Supplementary Material are built from these result files (see [Result files](#result-files)).
 
 ## Structure
 
 ```
+README.md                     this file
+Supplementary_Material.pdf    Supplementary Material of the article
+HDiet_vPython.exe             Hdiet Calculator v1.4 for Windows (Python build)
+HDiet_vRust.exe               Hdiet Calculator v1.4 for Windows (Rust build)
 data/
-  FTIR/                   raw ATR-FTIR exports, one per flour (12 files, .dpt)
-  published_data.csv      radiometric, elemental and consumption data of the 13 flours
-  sample_metadata.csv     sample information (Table S1)
-pipeline/                 analysis code: config.py, spectra_utils.py and steps 01–07
-results/                  CSV outputs of the pipeline
+  FTIR/                       raw ATR-FTIR exports, one per flour (12 files, .dpt)
+  published_data.csv          radiometric, elemental and consumption data of the 13 flours
+  sample_metadata.csv         sample information (Table S1)
+pipeline/                     analysis code: config.py, spectra_utils.py and steps 01–07
+program_projects/
+  HDiet_vPython/              Python source of the calculator (hdiet_gui.py)
+  HDiet_Rust/                 Rust source of the calculator (Cargo project)
+results/                      CSV outputs of the pipeline (54 files)
 ```
+
+Zenodo does not store folders. In the Zenodo record, `data/`, `pipeline/`, `program_projects/` and `results/` are provided together in a ZIP archive, which has to be extracted before the pipeline is run.
+
+## Calculator
+
+`HDiet_vPython.exe` and `HDiet_vRust.exe` are two builds of the Hdiet Calculator, version 1.4, a desktop program for 64-bit Windows that runs without installation. Hdiet expresses the annual committed effective dose from ingested radionuclides as a fraction of a reference dose (Dref, 1 mSv y⁻¹ by default). From the activity concentrations measured in a food, the calculator evaluates Eqs. (6)–(10) of the article for ²¹⁰Po, ²¹⁰Pb, ²²⁶Ra, ²²⁸Ra, ²³²Th, ²³⁸U, ⁹⁰Sr and ¹³⁷Cs, or any subset of them:
+
+* every intake scenario at once: the concentration screen (f = 1), f = 0.1 (the fraction used in the derivation of the Codex guideline levels), the population average (f = m/M, from the per-capita consumption), a habitual consumer eating a fixed daily portion, and a custom f;
+* partial indices, named by the radionuclides they include and reported as lower bounds, when only some radionuclides were measured;
+* propagated measurement uncertainties, the critical daily intakes at which the index reaches 0.1, 1 and 10, the provisional interpretation bands and the nominal lifetime risk indicator of Eq. (10);
+* six age groups (the Codex infant construction, 1, 5, 10 and 15 years, and adults) with the ingestion dose coefficients of ICRP Publication 72, as compiled in ICRP Publication 119, in an editable parameter database;
+* a diet basket that adds the index over several foods, the building-material indices for comparison, and the export of reports (TXT), baskets (CSV) and parameter sets (JSON).
+
+`HDiet_vPython.exe` is the original implementation, written in Python with a Tkinter interface; it is self-contained. `HDiet_vRust.exe` is a port of the same calculator to Rust with an egui interface; it requires OpenGL and the Microsoft Visual C++ runtime (`VCRUNTIME140.dll`), which most Windows installations already have. The two programs differ in the layout of the interface and in the format of the saved reports.
+
+The source code of both builds is in `program_projects/`. `HDiet_vPython/hdiet_gui.py` is the complete Python program (Python 3, standard library only); run it with `python hdiet_gui.py`. `HDiet_Rust/` is the Cargo project of the Rust port; its `README.md` and `LEIA-ME.txt` (in Portuguese) explain how to build and check it, and `cargo test` compares its numerical core with reference results generated by the Python program (`tests/reference.json`; relative tolerance 10⁻¹²).
+
+Neither executable is digitally signed, so Windows may display a security warning; select "More info" and then "Run anyway".
+
+## Supplementary Material
+
+`Supplementary_Material.pdf` is the Supplementary Material of the article: Sections S1–S6, Figs. S1–S7 and Tables S1–S15.
 
 ## Data
 
@@ -38,22 +67,22 @@ results/                  CSV outputs of the pipeline
 | 01 | `01_load_and_correct.py` | conversion of the exports to absorbance on a common 1 cm⁻¹ grid; negative-absorbance diagnostic of contaminated backgrounds; constrained spectral subtraction of the flagged spectra; smoothing, baseline correction and area normalisation | `absorbance_*.csv`, `diagnosis_negative_bands.csv`, `correction_report.csv`, `session_residue.csv`, `spectra_metadata.csv`, `samples_status.csv` |
 | 02 | `02_descriptors.py` | band areas, peak heights, band-area ratios and Spectral Matrix Index (SMI) | `ftir_descriptors.csv` |
 | 03 | `03_pca_hca.py` | principal component analysis (model A, seven artefact-free spectra; model B, ten usable spectra) and Ward hierarchical clustering | `pca_*.csv`, `hca_*.csv` |
-| 04 | `04_integration.py` | integration with the published data; potassium from <sup>40</sup>K; Spearman correlations with permutation p-values, bootstrap confidence intervals, leave-one-out ranges and Benjamini–Hochberg adjustment; power of the Spearman test; class summaries | `integrated_dataset.csv`, `correlations_*.csv`, `k_consistency.csv`, `power_spearman.csv`, `class_summary.csv`, `processing_contrast.csv`, `hdiet_table.csv` |
-| 05 | `05_hdiet_indices.py` | screening limits (Eq. 7), age-specific limits, building-material indices and H<sub>diet,Ra</sub> of the flours | `hdiet_screening_limits.csv`, `hdiet_age_limits.csv`, `indices_comparison.csv` |
+| 04 | `04_integration.py` | integration with the published data; potassium from ⁴⁰K; Spearman correlations with permutation p-values, bootstrap confidence intervals, leave-one-out ranges and Benjamini–Hochberg adjustment; power of the Spearman test; class summaries | `integrated_dataset.csv`, `correlations_*.csv`, `k_consistency.csv`, `power_spearman.csv`, `class_summary.csv`, `processing_contrast.csv`, `hdiet_table.csv` |
+| 05 | `05_hdiet_indices.py` | screening limits (Eq. 7), age-specific limits, building-material indices and Hdiet,Ra of the flours | `hdiet_screening_limits.csv`, `hdiet_age_limits.csv`, `indices_comparison.csv` |
 | 06 | `06_qc_validation.py` | validation of the negative-absorbance diagnostic and of the constrained subtraction (synthetic contamination, threshold, noise, baseline drift, reference windows) | `qc_*.csv` |
 | 07 | `07_hdiet_scenarios.py` | limits per daily intake (Eq. 9), critical intakes, band sensitivity, headroom for unmeasured radionuclides, Codex comparison and infant scenarios, lifetime risk indicator (Eq. 10), potassium agreement | `hdiet_*.csv`, `k_agreement.csv` |
 
-Steps 01 and 05 also write two JSON files with details of the spectral correction and a summary of the index comparison (`correction_details.json`, `indices_summary.json`).
+Steps 01 and 05 also write two JSON files with details of the spectral correction and a summary of the index comparison (`correction_details.json`, `indices_summary.json`). They are written to `results/` when the pipeline is run and are not part of the archived results.
 
 ## How to run
 
-Python 3.11 with NumPy, pandas and SciPy is required (tested with numpy 2.4.6, pandas 2.3.3 and scipy 1.17.1):
+Python 3.11 with NumPy (2.0 or later), pandas and SciPy is required (tested with numpy 2.4.6, pandas 2.3.3 and scipy 1.17.1):
 
 ```
 pip install numpy==2.4.6 pandas==2.3.3 scipy==1.17.1
 ```
 
-From the repository root, run the steps in order:
+From the folder that contains `pipeline/`, `data/` and `results/`, run the steps in order:
 
 ```
 python pipeline/01_load_and_correct.py
@@ -65,12 +94,14 @@ python pipeline/06_qc_validation.py
 python pipeline/07_hdiet_scenarios.py
 ```
 
-Each step reads the files written by the previous steps and writes its outputs to `results/`. A complete run takes less than a minute on a desktop computer. The random seeds of the permutation, bootstrap and Monte Carlo calculations are fixed; with Python 3.11 and these package versions, a complete run reproduces every CSV file in `results/` exactly.
+Each step reads the files written by the previous steps and writes its outputs to `results/`. A complete run takes less than a minute on a desktop computer. The random seeds of the permutation, bootstrap and Monte Carlo calculations are fixed.
+
+The archived files in `results/` were written on Windows (CRLF line endings). Byte-for-byte agreement with them is to be expected only on the same platform and with the same builds of the numerical libraries. In a run on Linux (x86-64) with the package versions given above, all 54 files were regenerated: thirty-four were identical to the archived files apart from the line endings, including the three `correlations_*.csv` tables and all `hdiet_*.csv` files but one; twenty differed by floating-point rounding only, namely `hdiet_scenarios_summary.csv`, in the sixteenth significant digit of one correlation coefficient, and nineteen files derived from the spectral processing (baseline-corrected and normalised spectra, descriptors, PCA, HCA linkage, synthetic-contamination tests and the tables built on them), by at most 1.1 × 10⁻⁵ in absolute value.
 
 ## Parameters
 
 * Spectral processing (`pipeline/config.py`): common wavenumber grid 400–3998 cm⁻¹ at 1 cm⁻¹, Savitzky–Golay smoothing (15 points, second order), analysis windows 3050–2800 and 1800–800 cm⁻¹, band windows of the descriptors. Negative-absorbance threshold (0.012 a.u.), reference windows and residue windows of the subtraction: `01_load_and_correct.py`.
-* Dosimetry (`05_hdiet_indices.py`, `07_hdiet_scenarios.py`): reference dose D<sub>ref</sub> = 1 mSv y⁻¹; reference consumption M = 550 kg y⁻¹ (adults) and 200 kg y⁻¹ (infants); ICRP Publication 72 ingestion dose coefficients as compiled in ICRP Publication 119; interpretation bands I ≤ 0.1, II 0.1–1, III 1–10, IV > 10.
+* Dosimetry (`05_hdiet_indices.py`, `07_hdiet_scenarios.py`): reference dose Dref = 1 mSv y⁻¹; reference consumption M = 550 kg y⁻¹ (adults) and 200 kg y⁻¹ (infants); ICRP Publication 72 ingestion dose coefficients as compiled in ICRP Publication 119; interpretation bands I ≤ 0.1, II 0.1–1, III 1–10, IV > 10.
 * Potassium (`04_integration.py`): specific activity of natural potassium, 31.7 Bq g⁻¹.
 * Statistics (`04_integration.py`): 20 000 permutations, 5 000 bootstrap resamples, Benjamini–Hochberg adjustment within each family of tests.
 
@@ -94,7 +125,7 @@ Each step reads the files written by the previous steps and writes its outputs t
 | Sections 3.8–3.9 | `hdiet_table.csv`, `hdiet_scenarios_summary.csv` |
 | Table S1 | `data/sample_metadata.csv` |
 | Table S2; Fig. S1 | `diagnosis_negative_bands.csv`; Fig. S1 also plots the raw exports in `data/FTIR` |
-| Table S3; Fig. S2 | `correction_report.csv`, `absorbance_relative.csv`, `absorbance_corrected.csv`, `session_residue.csv`, `correction_details.json` |
+| Table S3; Fig. S2 | `correction_report.csv`, `absorbance_relative.csv`, `absorbance_corrected.csv`, `session_residue.csv`, `correction_details.json` (written when the pipeline is run) |
 | Table S4 | `ftir_descriptors.csv` |
 | Table S5a; Fig. S3a,b | `qc_threshold_margin.csv`, `qc_noise_level.csv`, `qc_noise_drift.csv`, `qc_anchor_residuals.csv`, `qc_window_variants.csv` |
 | Table S5b; Fig. S3c,d | `qc_synthetic_recovery.csv`, `qc_synthetic_by_path.csv`, `qc_synthetic_summary.csv` |
@@ -110,19 +141,24 @@ Each step reads the files written by the previous steps and writes its outputs t
 | Table S12b | `hdiet_band_sensitivity.csv` |
 | Table S13 | `hdiet_headroom.csv` |
 | Table S14 | `hdiet_elcr.csv` |
-| Fig. S7 | `indices_comparison.csv`, `integrated_dataset.csv`; the Spearman coefficient between SMI and H<sub>diet,Ra</sub> equals the SMI–<sup>228</sup>Ra entry of `correlations_ftir_primary_clean7.csv`, because the two outcomes have identical ranks for the seven artefact-free spectra |
+| Table S15 | compiled from the cited literature; no result file |
+| Fig. S7 | `indices_comparison.csv`, `integrated_dataset.csv`; the Spearman coefficient between SMI and Hdiet,Ra equals the SMI–²²⁸Ra entry of `correlations_ftir_primary_clean7.csv`, because the two outcomes have identical ranks for the seven artefact-free spectra |
 
 The remaining files document the spectral processing step by step: acquisition range and maximum transmittance of each export (`spectra_metadata.csv`), absorbance on the common grid before any correction (`absorbance_raw.csv`) and after baseline correction (`absorbance_baselined.csv`) and the SNV-scaled matrix analysed by PCA (`pca_matrix_snv.csv`).
 
 ## Provenance and limitations
 
 * The activity concentrations, element concentrations and consumption data are those published by Faria da Silva et al. (2026); the gamma-ray and EDXRF spectra are not reanalysed here.
-* Only <sup>226</sup>Ra and <sup>228</sup>Ra were measured among the dose-relevant radionuclides, so the index values of the flours are partial indices and lower bounds of the full index.
+* Only ²²⁶Ra and ²²⁸Ra were measured among the dose-relevant radionuclides, so the index values of the flours are partial indices and lower bounds of the full index.
 * Each flour is represented by one commercial product and one ATR-FTIR spectrum; the statistical unit is the flour product, and the correlations between spectral and radiometric data are exploratory.
 * The consumption data are national per-capita averages that include non-consumers.
 
+## Licence
+
+The files of this record are distributed under the licence stated on its Zenodo page (Creative Commons Attribution 4.0 International, CC BY 4.0). The two executables include third-party components (the Python and Tcl/Tk runtimes; Rust libraries and fonts), which remain under their own licences; those of the Rust components are listed in `program_projects/HDiet_Rust/THIRD_PARTY.txt`.
+
 ## Citation
 
-If you use these data or code, please cite the article above and the source of the radiometric and elemental data:
+If you use these files, please cite the article above, this Zenodo record (through the DOI shown on its page) and the source of the radiometric and elemental data:
 
 L. Faria da Silva, E.L. Almeida, J.L. Thalhofer, C.O. Pastrana Orejuela, L. Barbosa da Silva, A. Xavier da Silva, Food Chem. 520, 149707 (2026). https://doi.org/10.1016/j.foodchem.2026.149707

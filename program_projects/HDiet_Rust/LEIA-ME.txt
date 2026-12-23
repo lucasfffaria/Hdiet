@@ -1,0 +1,46 @@
+HDiet 1.4  |  Calculadora do Dietary Hazard Index em Rust
+Windows x64  •  Interface em inglês
+
+COMO ABRIR
+
+Abra HDiet_vRust.exe, disponível no mesmo registro do Zenodo, ou o
+HDiet.exe gerado pela sua compilação. Você pode usar o programa sem
+instalar Python, Rust ou uma IDE. A interface usa OpenGL.
+Esta compilação não tem assinatura digital. O Windows pode indicar
+que o editor é desconhecido.
+
+CONFERÊNCIA RÁPIDA
+
+1. Em Parameters, clique em Restore defaults para usar os valores originais.
+2. Em Calculator, clique em Load example. A amostra é Brazil nut flour,
+   o grupo é Adult e as atividades são Ra-226 = 33 ± 1 e Ra-228 = 23,5 ± 0,8 Bq/kg.
+3. Confira o índice parcial H_diet,Ra. A tela mostra os valores arredondados.
+
+   Cenário                         H antes da formatação       Faixa
+   Dieta inteira, f = 1            14,00025                    IV
+   Hipótese de f = 0,1              1,400025                   III
+   Média de 0,05 kg/ano             0,00127275                 I
+   Porção de 20 g/dia               0,1858215                  II
+
+4. Use Add to basket. A cesta prioriza o consumo anual per capita.
+   Na ausência dele, usa a porção diária ou, por último, a fração personalizada.
+   Edite a massa anual na própria tabela. Export CSV salva os resultados.
+5. Save report salva um TXT. Em Parameters, Apply changes aplica as
+   alterações e Save JSON exporta a configuração exibida. Load JSON lê
+   as configurações do HDiet original. O programa procura hdiet_params.json
+   no diretório de trabalho ao iniciar. A cesta permanece apenas na sessão.
+
+INTERPRETAÇÃO
+
+Mantenha as atividades e o consumo na mesma base de massa. Deixe em
+branco os radionuclídeos sem medição. Digite 0 para uma medição igual a zero.
+O exemplo é parcial. O cenário de dieta inteira para produto seco é hipotético.
+Consulte Help para as equações, hipóteses e limitações do modelo original.
+
+VERIFICAÇÃO
+
+O HDiet_vRust.exe foi compilado no Windows x64 por compilar_HDiet.bat,
+que executa os testes antes de compilar. A interface é testada por
+eventos simulados. Os testes comparam a implementação com a versão em
+Python e verificam a reprodução do código, sem uma avaliação científica
+independente das hipóteses.
